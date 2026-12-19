@@ -7,6 +7,7 @@ ServiceNow に関する個人発行の電子書籍 PDF を配布するリポジ�
 | 書名 | バージョン | 配布場所 |
 |---|---|---|
 | 使われ続ける CMDB/CSDMの基本と設計（ServiceNow® を用いた実践ガイド） | 初版 v1.0.0（2026年12月22日）  | [cmdb-csdm-v1.0.0](https://github.com/Senoos-299/servicenow-books/releases/tag/cmdb-csdm-v1.0.0) |
+| CIS - Data Foundations (CMDB and CSDM)に合格するための解説書 | v1.0 | [cis-df-v1.0.0](https://github.com/Senoos-299/servicenow-books/releases/tag/cis-df-v1.0.0) |
 
 ## ダウンロード方法
 
