@@ -1,12 +1,12 @@
-# ServiceNow 関連書籍 配布リポジトリ
+# ServiceNow 関連資料・書籍 配布リポジトリ
 
 ServiceNow に関する個人発行の電子書籍 PDF を配布するリポジトリです。PDF 本体は [GitHub Releases](https://github.com/Senoos-299/servicenow-books/releases) のアセットとして公開しています。
 
 ## 配布中の書籍
 
-| 書名 | 版 | 著者 | 配布場所 |
-|---|---|---|---|
-| 使われ続ける CMDB/CSDMの基本と設計（ServiceNow® を用いた実践ガイド） | 初版 v1.0.0（2026年12月22日） | 妹尾 進吉 | [cmdb-csdm-v1.0.0](https://github.com/Senoos-299/servicenow-books/releases/tag/cmdb-csdm-v1.0.0) |
+| 書名 | バージョン | 配布場所 |
+|---|---|---|
+| 使われ続ける CMDB/CSDMの基本と設計（ServiceNow® を用いた実践ガイド） | 初版 v1.0.0（2026年12月22日）  | [cmdb-csdm-v1.0.0](https://github.com/Senoos-299/servicenow-books/releases/tag/cmdb-csdm-v1.0.0) |
 
 ## ダウンロード方法
 
