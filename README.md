@@ -1,6 +1,6 @@
 # ServiceNow 関連資料・書籍 配布リポジトリ
 
-ServiceNow に関する個人発行の電子書籍 PDF を配布するリポジトリです。PDF 本体は [GitHub Releases](https://github.com/Senoos-299/servicenow-books/releases) のアセットとして公開しています。
+ServiceNow に関する個人発行の電子書籍やレポートを配布するリポジトリです。PDF 本体は [GitHub Releases](https://github.com/Senoos-299/servicenow-books/releases) のアセットとして公開しています。
 
 ## 配布中の書籍
 
